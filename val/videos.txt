@@ -1,0 +1,4 @@
+# Vidéos de Valentin montrées dans « Ta journée » (LCE Val seulement pour l'instant).
+# Une vidéo par ligne : lien YouTube | titre. LA PLUS RÉCENTE EN HAUT : c'est la seule que l'appli montre.
+# Un lien « shorts » s'affiche en vertical, les autres en horizontal. Les lignes qui commencent par # sont ignorées.
+https://youtu.be/WkIte4bAl7c | Vidéo de test : la matrice d'Eisenhower
