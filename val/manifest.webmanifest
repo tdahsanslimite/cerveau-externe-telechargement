@@ -1,0 +1,19 @@
+{
+  "name": "LCE Val",
+  "short_name": "LCE Val",
+  "lang": "fr",
+  "start_url": "/cerveau-externe-telechargement/val/",
+  "scope": "/cerveau-externe-telechargement/val/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F3E8",
+  "theme_color": "#0C4450",
+  "icons": [
+    {
+      "src": "/cerveau-externe-telechargement/val/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
